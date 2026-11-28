@@ -98,32 +98,6 @@ something, which talks to `youtube.com` directly.
 
 ---
 
-## Build it yourself
-
-```bash
-./gradlew :app:assembleRelease
-# app/build/outputs/apk/release/app-release.apk
-```
-
-Requires JDK 17 and the Android SDK (compileSdk 35, build-tools 35.0.0).
-The release keystore lives in `keystore/` with the passwords in `keystore.properties` -
-replace both before publishing anything real.
-
----
-
-## Project layout
-
-```
-app/src/main/kotlin/com/focusguard/app/
-├── classify/        Channel lookup (YouTubeResolver), reference list, scoring
-├── data/            SQLite schema, repository, preferences, models
-├── service/         Accessibility guard, shared guard state, notifications
-├── ui/              Compose screens + view model
-├── BlockActivity.kt The warning screen
-├── MainActivity.kt  Navigation shell
-└── ShareActivity.kt "Share to FocusGuard" handler
-```
-
 ## Notes and limits
 
 * Time figures are **estimates** based on how long a video is on screen, not exact playback
